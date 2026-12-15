@@ -1,0 +1,23 @@
+# C build artifacts
+*.o
+*.out
+server/server
+
+# Logs & runtime files
+*.log
+*.pid
+
+# Docker overrides & secrets
+.env
+.env.*
+docker-compose.override.yml
+
+# IDEs & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
