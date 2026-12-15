@@ -1,6 +1,6 @@
 # FastCGI C Microservice & Nginx Reverse Proxy (Docker)
 
-[![CI](https://github.com/wynonaro/devops-nginx-docker/actions/workflows/ci.yml/badge.svg)](https://github.com/wynonaro/devops-nginx-docker/actions/workflows/ci.yml)
+[![CI](https://github.com/hulkar04/devops-nginx-docker/actions/workflows/ci.yml/badge.svg)](https://github.com/hulkar04/devops-nginx-docker/actions/workflows/ci.yml)
 
 ## Overview
 
